@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Candor</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">Candor</div>
+  <div id="mode" class="mode">…</div>
+</header>
+<div class="disclaimer">Decision support only. AI suggestions must be reviewed by a registered medical practitioner. Prototype with synthetic data; do not enter real patient data.</div>
+<div class="layout">
+  <aside class="sidebar">
+    <input id="search" type="search" placeholder="Search name, phone, ABHA…">
+    <button id="newPatientBtn" class="btn primary full">+ New patient</button>
+    <ul id="patientList" class="patient-list"></ul>
+  </aside>
+  <main id="main" class="main">
+    <div class="empty">Select a patient on the left, or add a new one.</div>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
